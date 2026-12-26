@@ -256,10 +256,25 @@
    "taken_on": "2026-06-23",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:33:06+09:00"
+  },
+  {
+   "id": "e11c16c68c65",
+   "sake_name": "飛露喜　純米大吟醸",
+   "brewery": "株式会社廣木酒造本店",
+   "address": "福島県河沼郡会津坂下町字市中二番甲3574",
+   "lat": 37.5606042,
+   "lng": 139.8257527,
+   "place_id": "ChIJJ6eBSCZN9V8RVVqAH054RvM",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2024-08-14",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:45:40+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、花泉酒造の「七ロ万」です。十四代やにいだしぜんしゅなど、最近の写真にもさまざまなお酒が並び、夏に撮られた過去の写真はありません。",
-  "en": "The newest photo features Nanaroman from Hanaizumi Shuzo. Recent photos also showcase a range of sake, including Juyondai and Niida Shizenshu; there are no past photos from summer."
+  "ja": "最新の写真は、廣木酒造本店の「飛露喜 純米大吟醸」ですね。最近の写真には七ロ万や十四代なども並び、さまざまなお酒が楽しめます。",
+  "en": "The newest photo features Hiroki Shuzo Honten’s Hiroki Junmai Daiginjo. Recent photos also include Nanaroman and Juyondai, showcasing a variety of sake."
  }
 }
