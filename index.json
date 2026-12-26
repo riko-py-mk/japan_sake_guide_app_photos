@@ -314,10 +314,38 @@
    "taken_on": "2026-12-25",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T21:58:01+09:00"
+  },
+  {
+   "id": "14875af49771",
+   "sake_name": "鍋島 New Moon",
+   "brewery": "富久千代酒造有限会社",
+   "address": "佐賀県鹿島市浜町１２４４−１",
+   "lat": 33.0936286,
+   "lng": 130.1148072,
+   "place_id": "ChIJjXU6MxslQDUR7Z0WPddQvlM",
+   "summary_ja": "鍋島 New Moonは、上品で爽快な香りと、しぼりたて生酒らしい溌剌とした口当たりが特徴です。旨味と甘みのバランスがよく、富山県産雄山錦を使った精米歩合50％の純米吟醸酒です。蔵元の富久千代酒造は佐賀県鹿島市に蔵を構え、「鍋島」は地元酒販店の若手後継者との連携から生まれたブランドです。",
+   "summary_en": "Nabeshima New Moon has an elegant, refreshing aroma and the lively character of freshly pressed unpasteurized sake. Its umami and sweetness are well balanced; it is a Junmai Ginjo made with Toyama-grown Oyama Nishiki rice polished to 50%. Its brewery, Fukuchiyo Shuzo, is based in Kashima, Saga, and the Nabeshima brand was created in collaboration with young successors of local liquor shops.",
+   "sources": [
+    {
+     "title": "石焼地鶏とりくら店主まさき|日本酒の良さを伝えたい (@torikura_japanese.sake)",
+     "url": "https://www.instagram.com/torikura_japanese.sake"
+    },
+    {
+     "title": "鍋島 - 富久千代酒造の感想 | Sakenote 日本酒データベース",
+     "url": "https://sakenote.herokuapp.com/sakes/8973?page=5&rating=4"
+    },
+    {
+     "title": "鍋島 New Moon | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000048832"
+    }
+   ],
+   "taken_on": "2026-11-25",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-27T02:46:53+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、高千代酒造の「シン　タカチヨ　あるひピンクのクマさんが」。最近の写真にはさまざまなお酒が並び、冬の過去写真「海底力」とも季節が重なっています。",
-  "en": "The newest photo is “Shin Takachiyo: One Day, a Pink Bear” from Takachiyo Shuzo. The recent photos feature a variety of sake, and this winter photo shares the season with the earlier “Kaiteiriki.”"
+  "ja": "最新の写真は、11月25日撮影の「鍋島 New Moon」。上品で爽快な香りと、しぼりたて生酒らしい溌剌とした口当たりが魅力です。ほかの最近の写真には「シン タカチヨ」や「十四代」などが並び、秋の過去写真にも「帰山」「名倉山」「新政 亜麻猫」など、季節の銘柄が集まっています。",
+  "en": "The newest photo, taken on November 25, features Nabeshima New Moon, with its refined, refreshing aroma and lively freshly pressed sake character. Recent photos also include Shin Takachiyo and Juyondai, while past autumn photos feature seasonal picks such as Kaizan, Nagurayama, and Aramasa Amaneko."
  }
 }
