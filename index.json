@@ -271,10 +271,25 @@
    "taken_on": "2024-08-14",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:45:40+09:00"
+  },
+  {
+   "id": "52c27e29f75b",
+   "sake_name": "会津娘　春泥",
+   "brewery": "株式会社 高橋庄作酒造店",
+   "address": "福島県会津若松市門田町大字一ノ堰字村東755",
+   "lat": 37.4493368,
+   "lng": 139.9154937,
+   "place_id": "ChIJRXy9xdFV9V8Ru7QEzWfmvX0",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2025-08-14",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:46:53+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、廣木酒造本店の「飛露喜 純米大吟醸」ですね。最近の写真には七ロ万や十四代なども並び、さまざまなお酒が楽しめます。",
-  "en": "The newest photo features Hiroki Shuzo Honten’s Hiroki Junmai Daiginjo. Recent photos also include Nanaroman and Juyondai, showcasing a variety of sake."
+  "ja": "最新の写真は、2025年8月14日撮影の「会津娘 春泥」です。最近の写真には「飛露喜 純米大吟醸」もあり、夏の過去写真にも同じ銘柄が見られます。",
+  "en": "The newest photo is “Aizu Musume Shundei,” taken on August 14, 2025. Recent photos also include “Hiroki Junmai Daiginjo,” the same sake featured in the past summer photos."
  }
 }
