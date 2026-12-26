@@ -157,10 +157,38 @@
    "taken_on": "2026-10-22",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:21:51+09:00"
+  },
+  {
+   "id": "db4a920f49fc",
+   "sake_name": "光栄菊",
+   "brewery": "光栄菊酒造株式会社",
+   "address": "佐賀県小城市三日月町織島2602番地3",
+   "lat": 33.2991858,
+   "lng": 130.2263004,
+   "place_id": "ChIJvX9z9mHNQTUROoHE6zITtgU",
+   "summary_ja": "光栄菊は、柑橘を思わせる酸味とフルーティーな甘み・旨味が特徴で、軽やかなキレを持つ酒です。多くは低アルコールで、フレッシュな生酒は開栓後に味わいが丸く変化するのも楽しめます。光栄菊酒造は、休蔵していた小城の蔵を引き継ぎ、2019年に酒造りを再開しました。",
+   "summary_en": "Koueigiku is known for citrus-like acidity alongside fruity sweetness and umami, finishing lightly and cleanly. Many bottlings are relatively low in alcohol, and fresh unpasteurized sake can develop a rounder flavor after opening. The brewery revived a dormant sake brewery in Ogi and resumed brewing in 2019.",
+   "sources": [
+    {
+     "title": "光栄菊を探究する｜日本酒とおつまみ探究ラボ",
+     "url": "https://studioshima.com/koueigiku"
+    },
+    {
+     "title": "光栄菊（こうえいぎく）おすすめ7選！人気の秘密や復活秘話を日本酒ソムリエがご紹介 | 美味しいお酒研究所",
+     "url": "https://www.shiawasewine-c.com/apps/note/51201"
+    },
+    {
+     "title": "光栄菊(こうえいぎく) - ページ159 | 日本酒 評価・通販 SAKETIME",
+     "url": "https://www.saketime.jp/brands/3256/page:159"
+    }
+   ],
+   "taken_on": "2026-10-22",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:23:05+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、10月22日に撮影された鳳凰美田 初しぼり 純米吟醸です。恵那山 Pureや寫樂、新政 亜麻猫、名倉山、帰山の最近の写真に加わり、秋の過去写真にもある恵那山 Pureと寫樂と並びます。",
-  "en": "The newest photo is Hōō Biden Hatsushibori Junmai Ginjo, taken on October 22. It joins recent photos of Ena San Pure, Sharaku, Aramasa Amaneko, Nagurayama, and Kaizan, and sits alongside Ena San Pure and Sharaku, which also appear in the past autumn photos."
+  "ja": "最新の写真は、10月22日に撮影された光栄菊です。鳳凰美田、恵那山、寫樂、新政、名倉山の最近の写真と並び、秋の過去写真にも恵那山と寫樂がありました。",
+  "en": "The newest photo is of Kōe菊, taken on October 22. It joins recent photos of Hōō Biden, Enasan, Sharaku, Aramasa, and Nagurayama; Enasan and Sharaku also appeared in past autumn photos."
  }
 }
