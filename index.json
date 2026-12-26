@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "7dc8de997fd1",
+   "sake_name": "海底力",
+   "brewery": "福司酒造（株）",
+   "address": "北海道釧路市住吉2-13-23",
+   "lat": 42.978004,
+   "lng": 144.3957859,
+   "place_id": "ChIJS8flDFk9cl8RoZqqbVED8Ps",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-12-23",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T19:45:07+09:00"
+  }
+ ],
+ "comment": {
+  "ja": "最新の写真は、福司酒造の「海底力」ですね。ほかの最近の写真や、冬に撮られた過去の写真はありません。",
+  "en": "The newest photo is “海底力” from Fukutsukasa Sake Brewery. There are no other recent photos or past photos taken in winter."
+ }
+}
