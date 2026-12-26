@@ -213,10 +213,25 @@
    "taken_on": "2026-09-20",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:25:59+09:00"
+  },
+  {
+   "id": "1a5ad4416096",
+   "sake_name": "十四代　大吟醸",
+   "brewery": "高木酒造株式会社",
+   "address": "〒995-0208 山形県村山市富並1826",
+   "lat": 38.5467841,
+   "lng": 140.3435503,
+   "place_id": "ChIJ9fQ8PSvii18RFJLa1Qgyl0Y",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-09-05",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:29:20+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、仁井田本家の「にいだしぜんしゅ ひやおろし」ですね。光栄菊や鳳凰美田など最近の写真に加わる、秋らしい一本ですね！",
-  "en": "The newest photo is Niida Honke’s “Niida Shizenshu Hiyaoroshi.” It’s a lovely autumn addition alongside recent photos of sake such as Kōeigiku and Hōōbiden!"
+  "ja": "十四代 大吟醸（高木酒造）の写真が届きました！にいだしぜんしゅや光栄菊、鳳凰美田など、最近のさまざまなお酒の写真と並んで楽しめます。",
+  "en": "A photo of Juyondai Daiginjo from Takagi Shuzo is here! It joins recent photos of a range of sake, including Niida Shizenshu, Koueigiku, and Houou Biden."
  }
 }
