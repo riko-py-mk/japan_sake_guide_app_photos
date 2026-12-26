@@ -114,10 +114,25 @@
    "taken_on": "2026-09-25",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:17:07+09:00"
+  },
+  {
+   "id": "2ca2488b0a04",
+   "sake_name": "恵那山 Pure",
+   "brewery": "はざま酒造株式会社",
+   "address": "岐阜県中津川市本町4丁目1番51号",
+   "lat": 35.4939116,
+   "lng": 137.5012042,
+   "place_id": "ChIJZx8wU0S0HGARBqSIYzQlIfA",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-09-30",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:18:16+09:00"
   }
  ],
  "comment": {
-  "ja": "寫樂の写真が新しく加わりました。透明感のある甘味と果実味、すっきりした後味が魅力の純米吟醸ですね。最近の写真には新政 亜麻猫、名倉山、帰山、海底力も並び、いろいろなお酒が楽しめます。",
-  "en": "A new photo of Sharaku has been added. This junmai ginjo is known for its clear sweetness and fruitiness, with a crisp finish. Recent photos also feature Aramane-ko, Nagurayama, Kaizan, and Kaiteiriki—a lovely variety of sake."
+  "ja": "最新の写真は、はざま酒造の「恵那山 Pure」ですね。最近の写真には「寫樂」などもあり、秋の過去写真にも「寫樂」が登場しています。",
+  "en": "The newest photo is Hazama Sake Brewery’s “Enasan Pure.” Recent photos also include “Sharaku” and others, and “Sharaku” appears in the past autumn photos too."
  }
 }
