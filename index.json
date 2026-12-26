@@ -86,10 +86,38 @@
    "taken_on": "2026-11-06",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:14:36+09:00"
+  },
+  {
+   "id": "2e3550b18bd7",
+   "sake_name": "寫樂",
+   "brewery": "宮泉銘醸株式会社",
+   "address": "福島県会津若松市東栄町8番7号",
+   "lat": 37.4921202,
+   "lng": 139.9310311,
+   "place_id": "ChIJ83wNdqJU9V8RNf2iahMDLm0",
+   "summary_ja": "五百万石を50％まで精米した定番の純米吟醸。透明感のある甘味と果実味が広がり、米の旨味も感じられ、後味はすっきりと切れます。宮泉銘醸は会津若松で1955年に創業し、蔵の井戸から湧く名水を仕込み水に用いています。",
+   "summary_en": "A flagship junmai ginjo made with Gohyakumangoku rice polished to 50%. It offers clear sweetness and fruitiness alongside rice umami, finishing cleanly. Founded in Aizuwakamatsu in 1955, Miyaizumi Meijo uses spring water from the brewery’s well for brewing.",
+   "sources": [
+    {
+     "title": "冩樂(写楽) 純米吟醸 | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000000225"
+    },
+    {
+     "title": "寫楽 純米吟醸(宮泉銘醸 福島県会津若松市) | 日本酒専門WEBメディア「SAKETIMES」",
+     "url": "https://jp.sake-times.com/knowledge/description/sake_syaraku"
+    },
+    {
+     "title": "「寫樂（しゃらく）」は“幻の酒”と呼ばれる、会津若松を代表する日本酒｜たのしいお酒.jp",
+     "url": "https://tanoshiiosake.jp/4226"
+    }
+   ],
+   "taken_on": "2026-09-25",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:17:07+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、新政酒造の「亜麻猫」。柑橘を思わせる酸味と米の甘みが魅力です。名倉山、帰山、海底力の最近の写真と並び、秋の過去写真はありません。",
-  "en": "The newest photo is Aramasa’s “Amaneko,” with citrus-like acidity and rice sweetness. It joins recent photos of Nagurayama, Kaizan, and Kaiteiriki; there are no past autumn photos."
+  "ja": "寫樂の写真が新しく加わりました。透明感のある甘味と果実味、すっきりした後味が魅力の純米吟醸ですね。最近の写真には新政 亜麻猫、名倉山、帰山、海底力も並び、いろいろなお酒が楽しめます。",
+  "en": "A new photo of Sharaku has been added. This junmai ginjo is known for its clear sweetness and fruitiness, with a crisp finish. Recent photos also feature Aramane-ko, Nagurayama, Kaizan, and Kaiteiriki—a lovely variety of sake."
  }
 }
