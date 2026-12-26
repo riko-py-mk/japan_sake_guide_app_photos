@@ -30,10 +30,38 @@
    "taken_on": "2026-11-17",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T19:49:33+09:00"
+  },
+  {
+   "id": "8bc3b54f272f",
+   "sake_name": "名倉山",
+   "brewery": "名倉山酒造株式会社",
+   "address": "福島県会津若松市千石町2-46",
+   "lat": 37.495088,
+   "lng": 139.939924,
+   "place_id": "ChIJ_8aBn6VU9V8ROmO7ZqQU0BQ",
+   "summary_ja": "この「純米大吟醸 一回火入れ」そのものの味わいを示す情報は確認できません。蔵は「きれいな甘さ」を酒造りのテーマとし、甘みと酸味の調和を目指しています。名倉山酒造は1918年創業で、東北清酒鑑評会で17年連続優等賞を受賞した実績があります。",
+   "summary_en": "The results do not state the taste of this specific Junmai Daiginjo, once-pasteurized sake. The brewery’s guiding aim is “clean sweetness,” with a balance of sweetness and acidity. Founded in 1918, Nagurayama Shuzo has received excellence awards at the Tohoku Sake Appraisal for 17 consecutive years.",
+   "sources": [
+    {
+     "title": "名倉山(なくらやま) | 日本酒 評価・通販 SAKETIME",
+     "url": "https://www.saketime.jp/brands/291"
+    },
+    {
+     "title": "日本名門酒会 公式サイト - 商品紹介-詳細-純米吟醸",
+     "url": "https://www.meimonshu.jp/modules/sakemap3/index.php?page=sakedetail&lid=470"
+    },
+    {
+     "title": "名倉山 純米大吟醸 鑑評会出品酒 | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000006983"
+    }
+   ],
+   "taken_on": "2026-11-10",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:09:48+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、2026年11月17日撮影の「帰山」（千曲錦酒造株式会社）です。最近の写真には、12月23日撮影の「海底力」（福司酒造（株））もあります。",
-  "en": "The newest photo is “帰山” by 千曲錦酒造株式会社, taken on November 17, 2026. Another recent photo is “海底力” by 福司酒造（株）, taken on December 23."
+  "ja": "11月10日の最新写真は、名倉山酒造の「名倉山 純米大吟醸 一回火入れ」です。最近の「帰山」「海底力」の写真にも並ぶ一枚ですね。",
+  "en": "The newest photo, taken November 10, features Nagurayama’s Junmai Daiginjo, once-pasteurized. It joins the recent photos of Kaeriyama and Kaiteiriki."
  }
 }
