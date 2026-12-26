@@ -286,10 +286,38 @@
    "taken_on": "2025-08-14",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:46:53+09:00"
+  },
+  {
+   "id": "5edcc799a85e",
+   "sake_name": "シン　タカチヨ　あるひピンクのクマさんが",
+   "brewery": "高千代酒造",
+   "address": "新潟県南魚沼市長崎328番地1",
+   "lat": 37.0160684,
+   "lng": 138.8782019,
+   "place_id": "ChIJac5Y9Lz39V8RToGECu0QIVc",
+   "summary_ja": "赤色酵母を使った淡いピンク色のおりがらみ生酒で、イチゴやアセロラを思わせる甘酸っぱさに、爽やかな発泡感が重なります。高千代酒造は新潟県南魚沼市に蔵を構え、1868年創業です。",
+   "summary_en": "This pale-pink, red-yeast origarami nama sake offers strawberry- and acerola-like sweet-tart flavors with a refreshing sparkle. Takachiyo Shuzo is based in Minamiuonuma, Niigata, and was founded in 1868.",
+   "sources": [
+    {
+     "title": "たかちよ feat. シンタカチヨ あるひピンクのクマさんがBABY おりがらみ生 720ml | 高千代（高千代酒造） | 酒専門店鍵や",
+     "url": "https://www.sake-kagiya.com/view/item/000000003502"
+    },
+    {
+     "title": "【開栓注意】シン タカチヨ あるひピンクのクマさんが BABY おり ...",
+     "url": "https://shop.sake-japan.jp?pid=189474523"
+    },
+    {
+     "title": "シン・タカチヨ BABY おりがらみ無濾過生原酒 あるひぴんくのくま ...",
+     "url": "https://www.nakasake.com/SHOP/20123.html"
+    }
+   ],
+   "taken_on": "2026-12-25",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T21:58:01+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、2025年8月14日撮影の「会津娘 春泥」です。最近の写真には「飛露喜 純米大吟醸」もあり、夏の過去写真にも同じ銘柄が見られます。",
-  "en": "The newest photo is “Aizu Musume Shundei,” taken on August 14, 2025. Recent photos also include “Hiroki Junmai Daiginjo,” the same sake featured in the past summer photos."
+  "ja": "最新の写真は、高千代酒造の「シン　タカチヨ　あるひピンクのクマさんが」。最近の写真にはさまざまなお酒が並び、冬の過去写真「海底力」とも季節が重なっています。",
+  "en": "The newest photo is “Shin Takachiyo: One Day, a Pink Bear” from Takachiyo Shuzo. The recent photos feature a variety of sake, and this winter photo shares the season with the earlier “Kaiteiriki.”"
  }
 }
