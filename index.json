@@ -228,10 +228,38 @@
    "taken_on": "2026-09-05",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:29:20+09:00"
+  },
+  {
+   "id": "a5130ece5017",
+   "sake_name": "七ロ万",
+   "brewery": "花泉酒造合名会社",
+   "address": "福島県南会津郡南会津町界中田６４６−１",
+   "lat": 37.264093,
+   "lng": 139.540476,
+   "place_id": "ChIJmWvJVQjYH2AR_zFo-fm6cqo",
+   "summary_ja": "七ロ万 本醸造酒そのものの味わいについては、提示された情報に記載がありません。七ロ万は瑞々しく穏やかな香りと、やわらかな甘み・すっきりした口当たりが特徴として紹介されています。花泉酒造は南会津の豪雪地帯にあり、全銘柄で「もち米四段仕込み」を行っています。",
+   "summary_en": "The provided information does not describe the taste of 七ロ万 本醸造酒 specifically. 七ロ万 is described as having a fresh, gentle aroma, soft sweetness, and a smooth, clean finish. Han泉 Brewery is based in snowy Minami-Aizu and uses a distinctive four-stage brewing method with glutinous rice across its range.",
+   "sources": [
+    {
+     "title": "七ロ万 純米大吟醸 一回火入れ | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000026823"
+    },
+    {
+     "title": "福島南会津の日本酒『七ロ万』は柔らかスッキリの初夏の味わい | 日本酒探訪",
+     "url": "https://saketanpo.com/todays-sake-review-nanaroman"
+    },
+    {
+     "title": "七ロ万(ななろまん) | 日本酒 評価・通販 SAKETIME",
+     "url": "https://www.saketime.jp/brands/3658"
+    }
+   ],
+   "taken_on": "2026-06-23",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:33:06+09:00"
   }
  ],
  "comment": {
-  "ja": "十四代 大吟醸（高木酒造）の写真が届きました！にいだしぜんしゅや光栄菊、鳳凰美田など、最近のさまざまなお酒の写真と並んで楽しめます。",
-  "en": "A photo of Juyondai Daiginjo from Takagi Shuzo is here! It joins recent photos of a range of sake, including Niida Shizenshu, Koueigiku, and Houou Biden."
+  "ja": "最新の写真は、花泉酒造の「七ロ万」です。十四代やにいだしぜんしゅなど、最近の写真にもさまざまなお酒が並び、夏に撮られた過去の写真はありません。",
+  "en": "The newest photo features Nanaroman from Hanaizumi Shuzo. Recent photos also showcase a range of sake, including Juyondai and Niida Shizenshu; there are no past photos from summer."
  }
 }
