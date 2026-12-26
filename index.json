@@ -15,10 +15,25 @@
    "taken_on": "2026-12-23",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T19:45:07+09:00"
+  },
+  {
+   "id": "6afb3c00037e",
+   "sake_name": "帰山",
+   "brewery": "千曲錦酒造株式会社",
+   "address": "日本、〒385-0021 ⻑野県佐久市⼤字⻑⼟呂1110番地",
+   "lat": 36.285357,
+   "lng": 138.4662327,
+   "place_id": "ChIJ2y1PFJrLHWARy16JL5VTBNA",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-11-17",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T19:49:33+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、福司酒造の「海底力」ですね。ほかの最近の写真や、冬に撮られた過去の写真はありません。",
-  "en": "The newest photo is “海底力” from Fukutsukasa Sake Brewery. There are no other recent photos or past photos taken in winter."
+  "ja": "最新の写真は、2026年11月17日撮影の「帰山」（千曲錦酒造株式会社）です。最近の写真には、12月23日撮影の「海底力」（福司酒造（株））もあります。",
+  "en": "The newest photo is “帰山” by 千曲錦酒造株式会社, taken on November 17, 2026. Another recent photo is “海底力” by 福司酒造（株）, taken on December 23."
  }
 }
