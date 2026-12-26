@@ -58,10 +58,38 @@
    "taken_on": "2026-11-10",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:09:48+09:00"
+  },
+  {
+   "id": "3c4139d2c2ca",
+   "sake_name": "新政 亜麻猫",
+   "brewery": "新政酒造株式会社",
+   "address": "秋田県秋田市大町6-2-35",
+   "lat": 39.71083309999999,
+   "lng": 140.1145569,
+   "place_id": "ChIJ4UMrdOXCj18RTnJawqE3YJk",
+   "summary_ja": "白麹を用いた純米酒で、柑橘やグレープフルーツを思わせる鮮やかな酸味に、米のジューシーな甘みと軽やかな旨みが重なります。新政酒造は協会6号酵母の発祥蔵として知られ、伝統を礎に白麹などを取り入れた実験的な酒造りにも取り組んでいます。",
+   "summary_en": "A white-koji junmai sake with vivid citrus and grapefruit-like acidity, balanced by juicy rice sweetness and a light umami. The brewery is known as the birthplace of Association No. 6 yeast and combines traditional brewing with experimental approaches, including the use of white koji.",
+   "sources": [
+    {
+     "title": "新政 亜麻猫（あまねこ）",
+     "url": "https://www.kitsune-sake.com/review/aramasa-amaneko"
+    },
+    {
+     "title": "新政 亜麻猫 2024 720ml | リンクサス酒販",
+     "url": "https://linx-as.store/products/aramasa-amaneko-720ml"
+    },
+    {
+     "title": "白麹仕込純米酒 亜麻猫（あまねこ） | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000047322"
+    }
+   ],
+   "taken_on": "2026-11-06",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:14:36+09:00"
   }
  ],
  "comment": {
-  "ja": "11月10日の最新写真は、名倉山酒造の「名倉山 純米大吟醸 一回火入れ」です。最近の「帰山」「海底力」の写真にも並ぶ一枚ですね。",
-  "en": "The newest photo, taken November 10, features Nagurayama’s Junmai Daiginjo, once-pasteurized. It joins the recent photos of Kaeriyama and Kaiteiriki."
+  "ja": "最新の写真は、新政酒造の「亜麻猫」。柑橘を思わせる酸味と米の甘みが魅力です。名倉山、帰山、海底力の最近の写真と並び、秋の過去写真はありません。",
+  "en": "The newest photo is Aramasa’s “Amaneko,” with citrus-like acidity and rice sweetness. It joins recent photos of Nagurayama, Kaizan, and Kaiteiriki; there are no past autumn photos."
  }
 }
