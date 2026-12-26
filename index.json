@@ -129,10 +129,38 @@
    "taken_on": "2026-09-30",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:18:16+09:00"
+  },
+  {
+   "id": "7e8e2d892aa1",
+   "sake_name": "鳳凰美田　初しぼり　純米吟醸",
+   "brewery": "小林酒造株式会社",
+   "address": "〒323-0061 栃木県小山市卒島743-1",
+   "lat": 36.3459749,
+   "lng": 139.769481,
+   "place_id": "ChIJu8Xy2AFGH2AROpmwXfSJQSA",
+   "summary_ja": "五百万石を55％まで精米した季節限定の純米吟醸生酒。マスカットやライチを思わせる華やかな香りと、搾りたてのフレッシュなガス感、ジューシーな旨みがあり、軽快で爽やかな余韻が続きます。小林酒造は1872年創業で、吟醸造りと麹造りを重視し、地元農家との連携にも取り組んでいます。",
+   "summary_en": "A seasonal Junmai Ginjo nama made with Gohyakumangoku rice polished to 55%. It offers floral muscat and lychee aromas, fresh spritz, juicy umami, and a light, refreshing finish. Founded in 1872, Kobayashi Shuzo emphasizes ginjo brewing and koji-making and works with local farmers.",
+   "sources": [
+    {
+     "title": "鳳凰美田 純米吟醸 初しぼり 720ml | 鳳凰美田（小林酒造） | 酒専門店鍵や",
+     "url": "https://www.sake-kagiya.com/view/item/000000000014"
+    },
+    {
+     "title": "鳳凰美田 初しぼり 純米吟醸 のレビュー｜味・香り・特徴を解説 (2026) - 日本のお酒たち",
+     "url": "https://2honsyu.hatenablog.com/entry/2026/10/29/132627"
+    },
+    {
+     "title": "栃木の鳳凰美田の初しぼりは、そのままでもお料理とでも美味しいお酒です。 - 女将の食卓",
+     "url": "https://www.madameokami.net/entry/hououbiden/hatsushibori"
+    }
+   ],
+   "taken_on": "2026-10-22",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:21:51+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、はざま酒造の「恵那山 Pure」ですね。最近の写真には「寫樂」などもあり、秋の過去写真にも「寫樂」が登場しています。",
-  "en": "The newest photo is Hazama Sake Brewery’s “Enasan Pure.” Recent photos also include “Sharaku” and others, and “Sharaku” appears in the past autumn photos too."
+  "ja": "最新の写真は、10月22日に撮影された鳳凰美田 初しぼり 純米吟醸です。恵那山 Pureや寫樂、新政 亜麻猫、名倉山、帰山の最近の写真に加わり、秋の過去写真にもある恵那山 Pureと寫樂と並びます。",
+  "en": "The newest photo is Hōō Biden Hatsushibori Junmai Ginjo, taken on October 22. It joins recent photos of Ena San Pure, Sharaku, Aramasa Amaneko, Nagurayama, and Kaizan, and sits alongside Ena San Pure and Sharaku, which also appear in the past autumn photos."
  }
 }
