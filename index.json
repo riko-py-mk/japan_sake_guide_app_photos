@@ -185,10 +185,38 @@
    "taken_on": "2026-10-22",
    "date_from_file": true,
    "uploaded_at": "2026-12-26T20:23:05+09:00"
+  },
+  {
+   "id": "7daa41ed7dec",
+   "sake_name": "にいだしぜんしゅ　ひやおろし",
+   "brewery": "株式会社 仁井田本家",
+   "address": "福島県郡山市田村町金沢字高屋敷139番地",
+   "lat": 37.342971,
+   "lng": 140.4394107,
+   "place_id": "ChIJu211Bf1pIGAR02TdYsvNAh0",
+   "summary_ja": "生酛仕込みのひやおろしで、穏やかなお米の香りと、熟成によるまろやかさ、濃厚で複雑な旨味が特徴です。仁井田本家は、酒米を農薬・化学肥料不使用の自然米に切り替え、純米酒のみを造る「全量自然米蔵」となった蔵元です。",
+   "summary_en": "This kimoto hiyaoroshi has a gentle rice aroma, mellow smoothness from aging, and rich, complex umami. Niida Honke became a brewery using only naturally grown rice, cultivated without pesticides or chemical fertilizers, and producing only junmai sake.",
+   "sources": [
+    {
+     "title": "にいだしぜんしゅ おだやか 生酛 冷やおろし 720ml",
+     "url": "https://www.syusendo-horiichi.co.jp/SHOP/13530.html"
+    },
+    {
+     "title": "#にいだしぜんしゅ #ひやおろし #仁井田本家 #生酛 #食中酒",
+     "url": "https://www.instagram.com/p/DfDjYihk-li"
+    },
+    {
+     "title": "秋の日本酒「ひやおろし」とは？ 味わいの特徴とおすすめ銘柄を360日日本酒を飲み尽くす唎酒師ライターが解説【2025年版】｜SAKETOMO",
+     "url": "https://saketomo.tv-aichi.co.jp/choose/20230922_hiyaoroshi23.html"
+    }
+   ],
+   "taken_on": "2026-09-20",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-26T20:25:59+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、10月22日に撮影された光栄菊です。鳳凰美田、恵那山、寫樂、新政、名倉山の最近の写真と並び、秋の過去写真にも恵那山と寫樂がありました。",
-  "en": "The newest photo is of Kōe菊, taken on October 22. It joins recent photos of Hōō Biden, Enasan, Sharaku, Aramasa, and Nagurayama; Enasan and Sharaku also appeared in past autumn photos."
+  "ja": "最新の写真は、仁井田本家の「にいだしぜんしゅ ひやおろし」ですね。光栄菊や鳳凰美田など最近の写真に加わる、秋らしい一本ですね！",
+  "en": "The newest photo is Niida Honke’s “Niida Shizenshu Hiyaoroshi.” It’s a lovely autumn addition alongside recent photos of sake such as Kōeigiku and Hōōbiden!"
  }
 }
