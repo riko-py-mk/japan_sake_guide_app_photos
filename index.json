@@ -342,10 +342,40 @@
    "taken_on": "2026-11-25",
    "date_from_file": true,
    "uploaded_at": "2026-12-27T02:46:53+09:00"
+  },
+  {
+   "id": "a46a3ac5cb65",
+   "sake_name": "紫宙 純米吟醸　スノーラベル",
+   "brewery": "株式会社紫波酒造店",
+   "address": "岩手県紫波郡紫波町宮手字泉屋敷2-4",
+   "lat": 39.56322309999999,
+   "lng": 141.1038955,
+   "place_id": "ChIJ__9vcvWGhV8RrIvLzfpSl6Q",
+   "romaji": "Shisora Junmai Ginjo Snow Label",
+   "grade": "",
+   "summary_ja": "美山錦で醸した純米吟醸無濾過生原酒で、澄んだ爽やかな甘い香りとふんわりした米の旨味、程よい酸味が調和します。軽快で透明感のある飲み口に、すっきりとしたキレのある後味が特徴です。紫宙は、紫波町から一字を取り、私たちを取り巻く宇宙・天空を表す言葉として名付けられました。",
+   "summary_en": "A Junmai Ginjo unfiltered nama genshu brewed with Miyama Nishiki, it balances a fresh, clear sweet aroma and soft rice umami with moderate acidity. Its light, transparent palate finishes cleanly and crisply. Shisora’s name combines a character from Shiwa Town with a word evoking the cosmos and sky around us.",
+   "sources": [
+    {
+     "title": "紫宙 純米吟醸 スノーラベル",
+     "url": "https://www.sakenomy.jp/sake/TST0000049691"
+    },
+    {
+     "title": "紫波酒造店 - 南部杜氏発祥の地 岩手の紫波",
+     "url": "https://www.shiwa-shuzoten.com/brand/sisora"
+    },
+    {
+     "title": "【日本酒】紫宙 スノーラベル 純米吟醸 無濾過生原酒",
+     "url": "https://yushuya51.exblog.jp/34065889"
+    }
+   ],
+   "taken_on": "2026-12-28",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-28T18:42:12+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、11月25日撮影の「鍋島 New Moon」。上品で爽快な香りと、しぼりたて生酒らしい溌剌とした口当たりが魅力です。ほかの最近の写真には「シン タカチヨ」や「十四代」などが並び、秋の過去写真にも「帰山」「名倉山」「新政 亜麻猫」など、季節の銘柄が集まっています。",
-  "en": "The newest photo, taken on November 25, features Nabeshima New Moon, with its refined, refreshing aroma and lively freshly pressed sake character. Recent photos also include Shin Takachiyo and Juyondai, while past autumn photos feature seasonal picks such as Kaizan, Nagurayama, and Aramasa Amaneko."
+  "ja": "新しい写真は紫宙 純米吟醸 スノーラベル。澄んだ甘い香りと米の旨味、程よい酸味に、すっきりしたキレが楽しめそうですね。最近の写真には鍋島 New Moonやシン タカチヨもあり、冬の過去写真にもシン タカチヨと海底力が並んでいます。",
+  "en": "The newest photo features Shichu Junmai Ginjo Snow Label, with its clear sweet aroma, rice umami, balanced acidity, and crisp finish. Recent photos also include Nabeshima New Moon and Shin Takachiyo, while past winter photos feature Shin Takachiyo and Kaiteiriki."
  }
 }
