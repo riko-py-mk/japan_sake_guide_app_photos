@@ -372,10 +372,40 @@
    "taken_on": "2026-12-28",
    "date_from_file": true,
    "uploaded_at": "2026-12-28T18:42:12+09:00"
+  },
+  {
+   "id": "7846f562fc4b",
+   "sake_name": "Kohryu feat しんたかちよ sparkling",
+   "brewery": "高千代酒造",
+   "address": "新潟県南魚沼市長崎３２８−１",
+   "lat": 37.016022,
+   "lng": 138.878116,
+   "place_id": "ChIJac5Y9Lz39V8RToGECu0QIVc",
+   "romaji": "KOHRYU feat. Shin-Takachiyo",
+   "grade": "無ろ過活性生酒",
+   "summary_ja": "KOHRYUとシン・タカチヨQのコラボによる、扁平精米の無濾過活性生酒。新酒らしいクリアな甘味にベリー系の酸味とほどよい発泡感があり、シン・タカチヨQの赤色酵母とKOHRYUのドライな酒質を合わせた試験醸造です。蔵元の高千代酒造は1868年創業で、巻機山の麓に位置します。",
+   "summary_en": "A collaboration between KOHRYU and Shin-Takachiyo Q, this flat-polished, unfiltered, lively nama sake offers clear new-sake sweetness, berry-like acidity, and gentle fizz. This experimental brew combines Shin-Takachiyo Q’s red yeast with KOHRYU’s dry style. Its brewery, Takachiyo Shuzo, was founded in 1868 and is located at the foot of Mount Makihata.",
+   "sources": [
+    {
+     "title": "KOHRYU SPARKLING 無濾過活性生酒 feat.シンタカチヨQ 新潟県高 ...",
+     "url": "https://www.nakasake.com/SHOP/20568.html"
+    },
+    {
+     "title": "酒泉洞堀一 Shusendo | 【 KOHRYU×シンタカチヨ（コーリュウ ...",
+     "url": "https://www.instagram.com/p/DgpRY4wh3jg"
+    },
+    {
+     "title": "KOHRYU（コウリュウ） feat.シンタカチヨQ あるひピンクのクマ ...",
+     "url": "https://www.sakeyodo.com/view/item/000000003892?category_page_id=ct36"
+    }
+   ],
+   "taken_on": "2026-12-29",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-30T11:32:06+09:00"
   }
  ],
  "comment": {
-  "ja": "新しい写真は紫宙 純米吟醸 スノーラベル。澄んだ甘い香りと米の旨味、程よい酸味に、すっきりしたキレが楽しめそうですね。最近の写真には鍋島 New Moonやシン タカチヨもあり、冬の過去写真にもシン タカチヨと海底力が並んでいます。",
-  "en": "The newest photo features Shichu Junmai Ginjo Snow Label, with its clear sweet aroma, rice umami, balanced acidity, and crisp finish. Recent photos also include Nabeshima New Moon and Shin Takachiyo, while past winter photos feature Shin Takachiyo and Kaiteiriki."
+  "ja": "最新の写真は、高千代酒造の「Kohryu feat しんたかちよ sparkling」。最近の写真には同じ高千代酒造の「シン タカチヨ」や「紫宙 スノーラベル」もあり、冬の過去写真にもこの2本が並んでいます。",
+  "en": "The newest photo is “Kohryu feat しんたかちよ sparkling” from Takachiyo Shuzo. Recent photos also include the brewery’s “シン タカチヨ” and “紫宙 スノーラベル,” and both appear among the past winter photos too."
  }
 }
