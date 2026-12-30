@@ -432,10 +432,40 @@
    "taken_on": "2026-12-29",
    "date_from_file": true,
    "uploaded_at": "2026-12-30T11:36:12+09:00"
+  },
+  {
+   "id": "3b6c2a9d8e8b",
+   "sake_name": "大嶺3粒　山田錦　無濾過生原酒",
+   "brewery": "大嶺酒造株式会社",
+   "address": "山口県美祢市大嶺町奥分2505",
+   "lat": 34.1664663,
+   "lng": 131.2060721,
+   "place_id": "",
+   "romaji": "Ohmine 3grain Yamada Nishiki Muroka Nama Genshu",
+   "grade": "無濾過生原酒",
+   "summary_ja": "山田錦を使った無濾過生原酒。マスカットやライチを思わせる華やかな香りと甘酸っぱくジューシーな味わいに、フレッシュなガス感と酸味が加わり、軽快ですっきりとした余韻です。大嶺酒造は50年以上休眠していた蔵を2010年に復活させ、伝統を尊重しながら新しい酒造りに取り組んでいます。",
+   "summary_en": "An unfiltered, undiluted nama sake made with Yamada Nishiki rice. It has a bright muscat-and-lychee aroma and a sweet-tart, juicy taste, lifted by fresh spritz and acidity for a lively, clean finish. Ohmine Shuzo revived a brewery that had been dormant for over 50 years in 2010 and makes sake with respect for tradition while pursuing new approaches.",
+   "sources": [
+    {
+     "title": "大嶺３粒 山田錦 無濾過生原酒 | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000048026"
+    },
+    {
+     "title": "Ohmine 3粒 無濾過生原酒 山田錦 720ml | Ohmine（大嶺酒造） | 酒専門店鍵や",
+     "url": "https://www.sake-kagiya.com/view/item/000000001700"
+    },
+    {
+     "title": "大嶺3粒 無濾過生原酒 山田錦 720ml（要冷蔵) - 酒舗 井上屋",
+     "url": "https://www.sakeweb.jp/product/1096"
+    }
+   ],
+   "taken_on": "2026-12-29",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-30T11:39:00+09:00"
   }
  ],
  "comment": {
-  "ja": "最新は、加茂錦酒造の「荷札酒 槽場汲み 純米大吟醸」。しぼりたての鮮度感と爽やかなガス感が魅力です。最近の写真には「Kohryu feat しんたかちよ sparkling」や「紫宙 純米吟醸 スノーラベル」もあり、冬に撮られた過去の写真にも「紫宙」「シン タカチヨ」「海底力」が並んでいます。",
-  "en": "The newest photo is Kamo Nishiki’s “Nifuda-shu Funaba-gumi Junmai Daiginjo,” noted for its fresh, just-pressed character and refreshing fizz. Recent photos also include “Kohryu feat しんたかちよ sparkling” and “Shisora Junmai Ginjo Snow Label”; past winter photos feature “Shisora,” “Shin Takachiyo,” and “Kaiteiriki.”"
+  "ja": "最新の写真は、大嶺酒造の「大嶺3粒 山田錦 無濾過生原酒」。華やかな香りと甘酸っぱくジューシーな味わいが楽しめそうですね。同じ12月29日には「荷札酒」と「Kohryu feat しんたかちよ」も投稿され、冬の写真には最近の「紫宙 スノーラベル」「シン タカチヨ」に加えて「海底力」もあります。",
+  "en": "The newest photo features Ohmine Shuzo’s “Ohmine 3 Grain Yamada Nishiki Muroka Nama Genshu,” with its fragrant aroma and sweet-tart, juicy taste. “Nifuda-shu” and “Kohryu feat Shintakachiyo sparkling” were also posted on December 29; the winter photos include the recent “Shichu Snow Label” and “Shin Takachiyo,” as well as “Kaiteiriki.”"
  }
 }
