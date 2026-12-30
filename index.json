@@ -462,10 +462,40 @@
    "taken_on": "2026-12-29",
    "date_from_file": true,
    "uploaded_at": "2026-12-30T11:39:00+09:00"
+  },
+  {
+   "id": "f12364b66b35",
+   "sake_name": "作 nouveau 2026",
+   "brewery": "清水清三郎商店株式会社",
+   "address": "三重県鈴鹿市若松東３丁目９−３３",
+   "lat": 34.868303,
+   "lng": 136.622748,
+   "place_id": "ChIJv0AFBSh2BGAR2tVDsm1L88Y",
+   "romaji": "Zaku Nouveau 2026",
+   "grade": "Junmai Daiginjo",
+   "summary_ja": "新酒のみずみずしい果実感があり、りんごを思わせる爽やかな香りと澄んだ味わい。穏やかな甘みと切れのよい後味が調和した、純米大吟醸です。鈴鹿市の清水清三郎商店が醸しています。",
+   "summary_en": "A fresh, fruity new sake with a crisp, apple-like aroma and clear taste. Gentle sweetness and a clean finish make for an elegant Junmai Daiginjo. It is brewed by Shimizu Seizaburo Shoten in Suzuka.",
+   "sources": [
+    {
+     "title": "Zaku Nouveau Junmaidaiginjo | Sakenomy - Discover Sake, Discover Japan",
+     "url": "https://www.sakenomy.jp/en/sake/TST0000048768"
+    },
+    {
+     "title": "Truly delicious Japanese sake of 2026: Junmai-shu, Junmai Ginjo, Junmai Daiginjo, Awamori... SAKE COMPETITION 2026 Announced - PREMIUM JAPAN",
+     "url": "http://www.premium-j.jp/en/spotlight/20260613_73662?gt_lang=en"
+    },
+    {
+     "title": "YEAR OF THE HORSE 2026 – Islander Junmai Daiginjo Limited Edition - ISLANDER SAKE BREWERY",
+     "url": "https://islandersake.com/archives/27942"
+    }
+   ],
+   "taken_on": "2026-12-29",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-30T11:42:46+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、大嶺酒造の「大嶺3粒 山田錦 無濾過生原酒」。華やかな香りと甘酸っぱくジューシーな味わいが楽しめそうですね。同じ12月29日には「荷札酒」と「Kohryu feat しんたかちよ」も投稿され、冬の写真には最近の「紫宙 スノーラベル」「シン タカチヨ」に加えて「海底力」もあります。",
-  "en": "The newest photo features Ohmine Shuzo’s “Ohmine 3 Grain Yamada Nishiki Muroka Nama Genshu,” with its fragrant aroma and sweet-tart, juicy taste. “Nifuda-shu” and “Kohryu feat Shintakachiyo sparkling” were also posted on December 29; the winter photos include the recent “Shichu Snow Label” and “Shin Takachiyo,” as well as “Kaiteiriki.”"
+  "ja": "最新の写真は、清水清三郎商店の「作 nouveau 2026」。りんごを思わせる爽やかな香りと澄んだ味わいが魅力ですね。大晦日の投稿が並ぶ中、冬の写真にも「紫宙 純米吟醸 スノーラベル」などがあり、季節の顔ぶれがそろっています。",
+  "en": "The newest photo is Zaku nouveau 2026 from Shimizu Seizaburo Shoten, with a refreshing apple-like aroma and a clear taste. It joins several end-of-year posts, while the winter photos also include Shichu Junmai Ginjo Snow Label and other seasonal picks."
  }
 }
