@@ -599,10 +599,27 @@
    "taken_on": "2026-12-30",
    "date_from_file": true,
    "uploaded_at": "2026-12-31T00:18:53+09:00"
+  },
+  {
+   "id": "9e27ae3de514",
+   "sake_name": "会津娘　純米",
+   "brewery": "株式会社 高橋庄作酒造店",
+   "address": "福島県会津若松市門田町一ノ堰村東755",
+   "lat": 37.4493368,
+   "lng": 139.9154937,
+   "place_id": "ChIJRXy9xdFV9V8Ru7QEzWfmvX0",
+   "romaji": "",
+   "grade": "純米酒",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-12-30",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-31T00:20:03+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、曙酒造の「天明 おりがらみ純米」ですね。最近の写真にはさまざまなお酒が並び、冬の過去写真では「作 nouveau 2026」と「大嶺3粒 山田錦 無濾過生原酒」も見られます。",
-  "en": "The newest photo is “Tenmei Origarami Junmai” from Akebono Shuzo. Recent photos feature a variety of sake, and the past winter photos also include “Zaku Nouveau 2026” and “Ohmine 3 Grain Yamadanishiki Muroka Nama Genshu.”"
+  "ja": "新着写真は、株式会社 高橋庄作酒造店の「会津娘 純米」ですね。12月29〜30日の最近の写真に加わり、冬の写真には「作 nouveau 2026」や「紫宙 純米吟醸 スノーラベル」なども並んでいます。",
+  "en": "The newest photo is “Aizu Musume Junmai” from Takahashi Shosaku Shuzo. It joins the recent photos from December 29–30, alongside winter photos such as “Zaku nouveau 2026” and “Shichu Junmai Ginjo Snow Label.”"
  }
 }
