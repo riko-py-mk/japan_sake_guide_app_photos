@@ -582,10 +582,27 @@
    "taken_on": "2026-12-30",
    "date_from_file": true,
    "uploaded_at": "2026-12-31T00:17:03+09:00"
+  },
+  {
+   "id": "dea0ebdfa83e",
+   "sake_name": "天明　おりがらみ純米",
+   "brewery": "曙酒造株式会社",
+   "address": "福島県河沼郡会津坂下町字戌亥乙2",
+   "lat": 37.5615051,
+   "lng": 139.8217746,
+   "place_id": "ChIJXzOBmChN9V8RhKlyyjM1yss",
+   "romaji": "",
+   "grade": "おりがらみ純米",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-12-30",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-31T00:18:53+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、新政酒造の「紫八咫」。控えめな甘さに、苺のような果実味ときめ細かな泡が楽しめる貴醸酒です。最近の写真には「信州亀齢 ヘキサゴン」や「ちえびじん dolce」など個性豊かな銘柄が並び、冬の過去写真にも「作 nouveau 2026」や「荷札酒 槽場汲み 純米大吟醸」などが登場しています。",
-  "en": "The newest photo features Aramasa Shuzo’s Murasaki Yata, a unique kijoshu with restrained sweetness, fresh strawberry-like fruit, and fine bubbles. Recent photos showcase a variety of distinctive bottles, including Shinshu Kirei Hexagon and Chiebijin dolce; past winter photos also include Zaku Nouveau 2026 and Nifuda-shu Sobajikumi Junmai Daiginjo."
+  "ja": "最新の写真は、曙酒造の「天明 おりがらみ純米」ですね。最近の写真にはさまざまなお酒が並び、冬の過去写真では「作 nouveau 2026」と「大嶺3粒 山田錦 無濾過生原酒」も見られます。",
+  "en": "The newest photo is “Tenmei Origarami Junmai” from Akebono Shuzo. Recent photos feature a variety of sake, and the past winter photos also include “Zaku Nouveau 2026” and “Ohmine 3 Grain Yamadanishiki Muroka Nama Genshu.”"
  }
 }
