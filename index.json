@@ -402,10 +402,40 @@
    "taken_on": "2026-12-29",
    "date_from_file": true,
    "uploaded_at": "2026-12-30T11:32:06+09:00"
+  },
+  {
+   "id": "ee29c1cb9689",
+   "sake_name": "荷札酒　槽場汲み　純米大吟醸",
+   "brewery": "加茂錦酒造株式会社",
+   "address": "新潟県加茂市仲町3-3",
+   "lat": 37.65822910000001,
+   "lng": 139.0563204,
+   "place_id": "ChIJRzeQyTvg9F8R2-wgVxCcWsU",
+   "romaji": "Nifuda-zake Funabagumi Junmai Daiginjo",
+   "grade": "純米大吟醸 槽場汲み",
+   "summary_ja": "五百万石を用いた槽場汲みの純米大吟醸で、しぼりたてらしい無垢な鮮度感と硬質な印象が特徴です。爽やかなガス感、クリアな飲み口に柔らかな甘みと酸味が調和した、軽快でモダンな味わいです。加茂錦酒造は1893年創業で、2016年に「荷札酒」ブランドを立ち上げました。",
+   "summary_en": "A Junmai Daiginjo made with Gohyakumangoku rice, this Funabagumi bottling is marked by fresh, just-pressed character and a firm, clean impression. Its crisp, lightly effervescent palate balances gentle sweetness and acidity in a modern, easy-drinking style. Founded in 1893, Kamo Nishiki Shuzo launched the Nifuda-zake brand in 2016.",
+   "sources": [
+    {
+     "title": "【バランス良し】甘味酸味が派手に踊るモダン日本酒。荷札酒 槽場汲み 純米大吟醸 瓶火入れ | スマート酒ライフ",
+     "url": "https://karicosyu.com/%E3%80%90%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E8%89%AF%E3%81%97%E3%80%91%E7%94%98%E5%91%B3%E9%85%B8%E5%91%B3%E3%81%8C%E6%B4%BE%E6%89%8B%E3%81%AB%E8%B8%8A%E3%82%8B%E3%83%A2%E3%83%80%E3%83%B3%E6%97%A5"
+    },
+    {
+     "title": "荷札酒（にふだざけ）｜加茂錦酒造の日本酒の特徴・味わいと飲み方 | サケナビ",
+     "url": "https://sakenavigation.com/nifudazake"
+    },
+    {
+     "title": "荷札酒 槽場汲み | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000047419"
+    }
+   ],
+   "taken_on": "2026-12-29",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-30T11:36:12+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、高千代酒造の「Kohryu feat しんたかちよ sparkling」。最近の写真には同じ高千代酒造の「シン タカチヨ」や「紫宙 スノーラベル」もあり、冬の過去写真にもこの2本が並んでいます。",
-  "en": "The newest photo is “Kohryu feat しんたかちよ sparkling” from Takachiyo Shuzo. Recent photos also include the brewery’s “シン タカチヨ” and “紫宙 スノーラベル,” and both appear among the past winter photos too."
+  "ja": "最新は、加茂錦酒造の「荷札酒 槽場汲み 純米大吟醸」。しぼりたての鮮度感と爽やかなガス感が魅力です。最近の写真には「Kohryu feat しんたかちよ sparkling」や「紫宙 純米吟醸 スノーラベル」もあり、冬に撮られた過去の写真にも「紫宙」「シン タカチヨ」「海底力」が並んでいます。",
+  "en": "The newest photo is Kamo Nishiki’s “Nifuda-shu Funaba-gumi Junmai Daiginjo,” noted for its fresh, just-pressed character and refreshing fizz. Recent photos also include “Kohryu feat しんたかちよ sparkling” and “Shisora Junmai Ginjo Snow Label”; past winter photos feature “Shisora,” “Shin Takachiyo,” and “Kaiteiriki.”"
  }
 }
