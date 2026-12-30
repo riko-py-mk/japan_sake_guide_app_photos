@@ -492,10 +492,40 @@
    "taken_on": "2026-12-29",
    "date_from_file": true,
    "uploaded_at": "2026-12-30T11:42:46+09:00"
+  },
+  {
+   "id": "a17cf1352371",
+   "sake_name": "ちえびじん dolce",
+   "brewery": "有限会社中野酒造",
+   "address": "大分県杵築市大字南杵築2487-1",
+   "lat": 33.4217715,
+   "lng": 131.6019106,
+   "place_id": "ChIJd7xEnKciRDURkWrnHz5LiIc",
+   "romaji": "Chiebijin Dolce",
+   "grade": "",
+   "summary_ja": "日本酒を仕込みに使い、1年間熟成させた貴醸酒。完熟ぶどうやキャラメルを思わせる濃厚な甘みととろみがあり、穏やかな酸やほのかな苦みが後味を引き締めます。中野酒造は大分県杵築市で1874年に創業した蔵元です。",
+   "summary_en": "A one-year-aged kijoshu made using sake in place of some of the brewing water. It has rich, viscous sweetness reminiscent of ripe grapes and caramel, balanced by gentle acidity and a hint of bitterness. Nakano Shuzo is a brewery founded in 1874 in Kitsuki, Oita.",
+   "sources": [
+    {
+     "title": "ちえびじん ドルチェ DOLCE 720ml（貴醸酒 日本酒 中野酒造） - 酒舗 井上屋",
+     "url": "https://www.sakeweb.jp/product/1451"
+    },
+    {
+     "title": "ちえびじん DOLCE | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000051055"
+    },
+    {
+     "title": "CHIEBIJIN DOLCE ちえびじん ドルチェ 720ml 貴醸酒1年熟成 中野酒造 : 創業160年・山城屋 九州大分の逸品 - 通販 - Yahoo!ショッピング",
+     "url": "https://store.shopping.yahoo.co.jp/yamashiroya/168955164.html"
+    }
+   ],
+   "taken_on": "2026-12-30",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-31T00:12:36+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、清水清三郎商店の「作 nouveau 2026」。りんごを思わせる爽やかな香りと澄んだ味わいが魅力ですね。大晦日の投稿が並ぶ中、冬の写真にも「紫宙 純米吟醸 スノーラベル」などがあり、季節の顔ぶれがそろっています。",
-  "en": "The newest photo is Zaku nouveau 2026 from Shimizu Seizaburo Shoten, with a refreshing apple-like aroma and a clear taste. It joins several end-of-year posts, while the winter photos also include Shichu Junmai Ginjo Snow Label and other seasonal picks."
+  "ja": "最新の写真は、中野酒造の「ちえびじん dolce」。完熟ぶどうやキャラメルを思わせる濃厚な甘みと、とろみが楽しめる貴醸酒ですね。最近の写真や冬の過去写真には「作 nouveau 2026」「荷札酒」「Kohryu feat しんたかちよ」なども並び、冬の銘柄が集まっています。",
+  "en": "The newest photo is Chiebijin dolce from Nakano Shuzo, a richly sweet, viscous aged sake with notes reminiscent of ripe grapes and caramel. Recent and past winter photos also include labels such as Zaku nouveau 2026, Nifuda-shu, and Kohryu feat Shintakachiyo, bringing together a collection of winter sake."
  }
 }
