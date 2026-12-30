@@ -522,10 +522,40 @@
    "taken_on": "2026-12-30",
    "date_from_file": true,
    "uploaded_at": "2026-12-31T00:12:36+09:00"
+  },
+  {
+   "id": "d8d43af11586",
+   "sake_name": "信州亀齢　ヘキサゴン",
+   "brewery": "岡崎酒造株式会社",
+   "address": "〒386-0012 長野県上田市中央4丁目7-33",
+   "lat": 36.4055048,
+   "lng": 138.2529843,
+   "place_id": "ChIJH1PAGSe9HWARsOy0XX1pZ-w",
+   "romaji": "Shinshu Kirei Hexagon",
+   "grade": "",
+   "summary_ja": "山田錦のふくよかな甘みと程よい酸味が調和する、バランスのよい純米大吟醸です。信州亀齢の最高峰として位置づけられ、一本ごとに手書きの番号が入る限定酒です。",
+   "summary_en": "A junmai daiginjo with full-bodied sweetness from Yamada Nishiki balanced by a measured acidity. Positioned as the pinnacle of Shinshu Kirei, it is a limited release with each bottle individually hand-numbered.",
+   "sources": [
+    {
+     "title": "信州亀齢 ヘキサゴン | Sakenomy - 日本酒を知り、日本を知る",
+     "url": "https://www.sakenomy.jp/sake/TST0000048597"
+    },
+    {
+     "title": "naoさん(2025年1月6日)の日本酒「信州亀齢」レビュー | 日本酒評価SAKETIME",
+     "url": "https://www.saketime.jp/reviews/322540"
+    },
+    {
+     "title": "信州亀齢 純米大吟醸ヘキサゴン 720ml 【専用化粧箱入り ... - 楽天市場",
+     "url": "https://item.rakuten.co.jp/sake-ichibun/10007601"
+    }
+   ],
+   "taken_on": "2026-12-30",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-31T00:15:27+09:00"
   }
  ],
  "comment": {
-  "ja": "最新の写真は、中野酒造の「ちえびじん dolce」。完熟ぶどうやキャラメルを思わせる濃厚な甘みと、とろみが楽しめる貴醸酒ですね。最近の写真や冬の過去写真には「作 nouveau 2026」「荷札酒」「Kohryu feat しんたかちよ」なども並び、冬の銘柄が集まっています。",
-  "en": "The newest photo is Chiebijin dolce from Nakano Shuzo, a richly sweet, viscous aged sake with notes reminiscent of ripe grapes and caramel. Recent and past winter photos also include labels such as Zaku nouveau 2026, Nifuda-shu, and Kohryu feat Shintakachiyo, bringing together a collection of winter sake."
+  "ja": "最新の写真は、山田錦の甘みと酸味が調和した限定酒「信州亀齢 ヘキサゴン」。年末の新酒や限定酒が並ぶ最近の投稿に加わり、冬の写真には「紫宙 スノーラベル」や「シン タカチヨ」などもありますね。",
+  "en": "The newest photo is “Shinshu Kirei Hexagon,” a limited sake balancing Yamada Nishiki’s rich sweetness with gentle acidity. It joins recent year-end posts featuring new and limited releases, while past winter photos also include “Shichū Snow Label” and “Shin Takachiyo.”"
  }
 }
