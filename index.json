@@ -616,10 +616,27 @@
    "taken_on": "2026-12-30",
    "date_from_file": true,
    "uploaded_at": "2026-12-31T00:20:03+09:00"
+  },
+  {
+   "id": "91ddfd43aa42",
+   "sake_name": "桂月",
+   "brewery": "土佐酒造株式会社",
+   "address": "高知県土佐郡土佐町田井418",
+   "lat": 33.7440929,
+   "lng": 133.5425731,
+   "place_id": "ChIJ8VSHmYzmUTURvI5Y5uVF1UI",
+   "romaji": "",
+   "grade": "",
+   "summary_ja": "",
+   "summary_en": "",
+   "sources": [],
+   "taken_on": "2026-12-31",
+   "date_from_file": true,
+   "uploaded_at": "2026-12-31T21:31:52+09:00"
   }
  ],
  "comment": {
-  "ja": "新着写真は、株式会社 高橋庄作酒造店の「会津娘 純米」ですね。12月29〜30日の最近の写真に加わり、冬の写真には「作 nouveau 2026」や「紫宙 純米吟醸 スノーラベル」なども並んでいます。",
-  "en": "The newest photo is “Aizu Musume Junmai” from Takahashi Shosaku Shuzo. It joins the recent photos from December 29–30, alongside winter photos such as “Zaku nouveau 2026” and “Shichu Junmai Ginjo Snow Label.”"
+  "ja": "大晦日の新しい写真は、土佐酒造の「桂月」ですね。最近の写真や冬の過去写真には「会津娘 純米」「天明 おりがらみ純米」などが並び、冬の日本酒が続々と登場しています。",
+  "en": "The newest photo, taken on New Year’s Eve, features “Keigetsu” from Tosa Shuzo. Recent and past winter photos include “Aizu Musume Junmai” and “Tenmei Origarami Junmai,” adding to a lovely lineup of winter sake."
  }
 }
