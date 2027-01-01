@@ -633,10 +633,40 @@
    "taken_on": "2026-12-31",
    "date_from_file": true,
    "uploaded_at": "2026-12-31T21:31:52+09:00"
+  },
+  {
+   "id": "f36b798d1080",
+   "sake_name": "雪小町　純米大吟醸",
+   "brewery": "有限会社 渡辺酒造本店",
+   "address": "福島県郡山市西田町三町目桜内10",
+   "lat": 37.453493,
+   "lng": 140.4403467,
+   "place_id": "ChIJLTXOuHxuIGARDvS3q3yzE2A",
+   "romaji": "Yukikomachi",
+   "grade": "純米大吟醸",
+   "summary_ja": "雪小町の純米大吟醸は、芳醇な米の旨みを感じさせつつ、爽やかなキレのある辛口の味わいが特徴です。渡辺酒造本店は地元産の酒米を重視し、低温でじっくり醸す酒造りを行っています。",
+   "summary_en": "Yukikomachi Junmai Daiginjo is described as dry, with rich rice flavor and a refreshing, crisp finish. Watanabe Shuzo Honten emphasizes locally grown sake rice and slow, low-temperature brewing.",
+   "sources": [
+    {
+     "title": "雪小町(ゆきこまち) | 日本酒 評価・通販 SAKETIME",
+     "url": "https://www.saketime.jp/brands/302"
+    },
+    {
+     "title": "雪小町の口コミ・評価・商品一覧 | 渡辺酒造本店（福島県）の日本酒 | Sakeai（サケアイ）",
+     "url": "https://sakeai.com/brand/394"
+    },
+    {
+     "title": "雪小町 - 渡辺酒造本店の感想 | Sakenote 日本酒データベース",
+     "url": "https://www.sakenote.com/sakes/9673"
+    }
+   ],
+   "taken_on": "2026-12-31",
+   "date_from_file": true,
+   "uploaded_at": "2027-01-01T11:30:33+09:00"
   }
  ],
  "comment": {
-  "ja": "大晦日の新しい写真は、土佐酒造の「桂月」ですね。最近の写真や冬の過去写真には「会津娘 純米」「天明 おりがらみ純米」などが並び、冬の日本酒が続々と登場しています。",
-  "en": "The newest photo, taken on New Year’s Eve, features “Keigetsu” from Tosa Shuzo. Recent and past winter photos include “Aizu Musume Junmai” and “Tenmei Origarami Junmai,” adding to a lovely lineup of winter sake."
+  "ja": "新しい写真は、芳醇な米の旨みと爽やかなキレのある辛口が特徴の「雪小町 純米大吟醸」です。最近の写真には「桂月」などが並び、冬の過去写真には「会津娘 純米」「天明 おりがらみ純米」など、最近の投稿と重なる銘柄もあります。",
+  "en": "The newest photo is 雪小町 Junmai Daiginjo, described as rich in rice flavor with a crisp, dry finish. Recent photos include 桂月 and others, while past winter photos feature several of the same bottles as the recent posts, including 会津娘 Junmai and 天明 Origarami Junmai."
  }
 }
